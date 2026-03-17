@@ -1,0 +1,134 @@
+{
+  "header": {
+    "doc_number": "000028399",
+    "job_name": "RLJ-1003-RFM_400",
+    "access_key": "26260347508411160439551100000283991362913538",
+    "series": "110",
+    "status_text": "Normal",
+    "grid_row_all_fields": [
+      "",
+      "110",
+      "000028399",
+      "47508411160439",
+      "47508411160439",
+      "Normal",
+      "12/03/2026 14:12:26",
+      "Autorizado",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "R$ 99,82",
+      "R$ 99,82",
+      "17/03/2026 14:28:10",
+      "13610681",
+      "CIA BRASILEIRA DE DISTRIBUICAO",
+      "",
+      "Não foram encontrados eventos novos para o documento"
+    ]
+  },
+  "history": [
+    {
+      "message": "Documento enfileirado na fila de envio",
+      "code": "194 ",
+      "date": "16/03/2026 12:00:28",
+      "status": "Sucesso"
+    },
+    {
+      "message": "Enviando documento",
+      "code": "4 ",
+      "date": "16/03/2026 12:00:33",
+      "status": "Sucesso"
+    },
+    {
+      "message": "Enviando documento no WebService síncrono",
+      "code": "470 ",
+      "date": "16/03/2026 12:00:33",
+      "status": "Sucesso"
+    },
+    {
+      "message": "Validação de schema realizado",
+      "code": "30 ",
+      "date": "16/03/2026 12:00:34",
+      "status": "Erro"
+    },
+    {
+      "message": "Rejeição: Falha no schema XML",
+      "code": "215 ",
+      "date": "16/03/2026 12:00:34",
+      "status": "Erro"
+    },
+    {
+      "message": "Chamada de integração de retorno de envio realizada",
+      "code": "99 ",
+      "date": "16/03/2026 12:00:34",
+      "status": "Sucesso"
+    },
+    {
+      "message": "Documento enfileirado na fila de envio",
+      "code": "194 ",
+      "date": "17/03/2026 14:27:58",
+      "status": "Sucesso"
+    },
+    {
+      "message": "Enviando documento no WebService síncrono",
+      "code": "470 ",
+      "date": "17/03/2026 14:28:04",
+      "status": "Sucesso"
+    },
+    {
+      "message": "Enviando documento",
+      "code": "4 ",
+      "date": "17/03/2026 14:28:04",
+      "status": "Sucesso"
+    },
+    {
+      "message": "Autorizado o uso da NF-e",
+      "code": "100 ",
+      "date": "17/03/2026 14:28:04",
+      "status": "Sucesso"
+    },
+    {
+      "message": "Enviando documento para o Cold",
+      "code": "26 ",
+      "date": "17/03/2026 14:28:05",
+      "status": "Aguardando"
+    },
+    {
+      "message": "Chamada de integração de retorno de envio realizada",
+      "code": "99 ",
+      "date": "17/03/2026 14:28:05",
+      "status": "Sucesso"
+    },
+    {
+      "message": "Documento inserido no Cold",
+      "code": "11 ",
+      "date": "17/03/2026 14:28:05",
+      "status": "Sucesso"
+    },
+    {
+      "message": "Enviando documento para impressão",
+      "code": "24 ",
+      "date": "17/03/2026 14:28:09",
+      "status": "Aguardando"
+    },
+    {
+      "message": "Documento impresso",
+      "code": "8 ",
+      "date": "17/03/2026 14:28:10",
+      "status": "Sucesso"
+    },
+    {
+      "message": "Documento enviado para impressão",
+      "code": "25 ",
+      "date": "17/03/2026 14:28:10",
+      "status": "Sucesso"
+    }
+  ],
+  "metadata": {
+    "execution_time": "32.02s",
+    "days_back_used": 15,
+    "timestamp": "2026-03-17T18:30:25.115Z"
+  }
+}

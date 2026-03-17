@@ -1,0 +1,5 @@
+{
+  "name": "NDD Error Resolver",
+  "description": "Automation tool to resolve 'Double Abort NDD' errors via Oracle DB and eMonitor web scraping.",
+  "requestFramePermissions": []
+}
